@@ -1,13 +1,12 @@
 # Sistema Inteligente de Monitoramento Ambiental – Open Source Consulting 🍷
 
 ## Link para os vídeos no Youtube:
-- Inserir vídeo 1  
-- Inserir vídeo 2  
+- https://youtu.be/Y_iQjzRrj3M?si=Qp47I0pAIoK7ljQc
 
 ---
 
 ## Link para acesso do Projeto no Tinkercad:
-Cole aqui o link público do projeto.
+- https://www.tinkercad.com/things/bq1Fb0Xv6tv-cp2-edge-vinharia-agnello/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard
 
 ---
 
